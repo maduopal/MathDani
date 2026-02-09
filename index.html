@@ -1,153 +1,87 @@
 <!DOCTYPE html>
-<html lang="id" class="scroll-smooth">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Les Privat Matematika & Fisika Bantul - MathDani</title>
-    <meta name="description" content="Bimbingan belajar privat Matematika dan Fisika SMP/SMA di Bantul & Jogja. Diajar oleh Dani, Mahasiswa Teknik Mesin UGM Semester 4. Pendekatan logika dan konsep.">
-    
+    <title>SentosaTeknik - Service AC Cepat & Bergaransi</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        brand: {
-                            50: '#eff6ff',
-                            100: '#dbeafe',
-                            600: '#2563eb', // Royal Blue
-                            700: '#1d4ed8',
-                        }
-                    }
-                }
-            }
-        }
-    </script>
-
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap');
         body { font-family: 'Inter', sans-serif; }
-        /* Pattern halus untuk background terang */
-        .bg-grid-slate { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='4' viewBox='0 0 4 4'%3E%3Cpath fill='%23cbd5e1' fill-opacity='0.4' d='M1 3h1v1H1V3zm2-2h1v1H3V1z'%3E%3C/path%3E%3C/svg%3E"); }
     </style>
+</head>
+<!-- 1. GANTI DISINI: Ubah 'bg-slate-900' untuk warna dasar body -->
+<body class="bg-emerald-950 text-white overflow-hidden">
 
-    </head>
-<body class="bg-slate-50 text-slate-700 leading-relaxed font-normal">
+    <!-- Background Image with Overlay -->
+    <div class="absolute inset-0 z-0">
+        <img src="https://images.unsplash.com/photo-1581094288338-2314dddb7bc3?q=80&w=1200&auto=format&fit=crop" 
+             alt="Background Service AC" 
+             class="w-full h-full object-cover opacity-20">
+        
+        <!-- 2. GANTI DISINI: Ubah 'from-blue-900/60' dan 'to-slate-900' untuk warna gradasi -->
+        <div class="absolute inset-0 bg-gradient-to-b from-emerald-900/60 to-emerald-950"></div>
+    </div>
 
-    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-slate-200 py-4 transition-all">
-        <div class="container mx-auto px-4 flex justify-between items-center">
-            <div class="font-extrabold text-2xl tracking-tight text-slate-900">
-                Math<span class="text-brand-600">Dani.</span>
-            </div>
-            <a href="https://wa.me/6288215518305?text=Halo%20Mas%20Dani,%20mau%20tanya%20les" 
-               class="bg-brand-600 hover:bg-brand-700 text-white px-5 py-2.5 rounded-full text-sm font-bold transition shadow-md shadow-brand-600/20">
-                Hubungi Saya
+    <!-- Main Content -->
+    <main class="relative z-10 h-screen flex flex-col items-center justify-center px-6 text-center">
+        
+        <!-- Logo/Brand -->
+        <div class="mb-8 flex items-center space-x-2">
+            <i class="fas fa-snowflake text-emerald-400 text-3xl"></i>
+            <span class="text-2xl font-bold tracking-tight">Sentosa<span class="text-emerald-400">Teknik</span></span>
+        </div>
+
+        <!-- Headline -->
+        <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4 tracking-tight">
+            AC Panas? <br>
+            <span class="text-emerald-400">Langsung Dingin</span> Hari Ini!
+        </h1>
+
+        <!-- Short Description -->
+        <p class="text-lg md:text-xl text-slate-300 mb-10 max-w-lg mx-auto">
+            Cuci AC • Tambah Freon • Perbaikan • Bongkar Pasang. Teknisi ahli datang ke lokasi Anda sekarang.
+        </p>
+
+        <!-- Direct CTA Button -->
+        <div class="flex flex-col w-full max-w-xs gap-4">
+            <a href="https://wa.me/6281234567890" 
+               class="bg-emerald-500 hover:bg-emerald-600 text-white text-xl font-bold py-5 px-8 rounded-2xl shadow-2xl shadow-emerald-500/40 transition-all transform hover:scale-105 flex items-center justify-center">
+                <i class="fab fa-whatsapp mr-3 text-3xl"></i> Pesan via WhatsApp
+            </a>
+            
+            <a href="tel:6281234567890" 
+               class="bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white font-semibold py-4 px-8 rounded-2xl transition-all flex items-center justify-center">
+                <i class="fas fa-phone-alt mr-2"></i> Telepon Langsung
             </a>
         </div>
-    </nav>
 
-    <section class="pt-36 pb-20 lg:pt-44 lg:pb-28 px-4 bg-white relative overflow-hidden">
-        <div class="absolute inset-0 bg-grid-slate mask-image-gradient"></div>
-        
-        <div class="container mx-auto text-center max-w-4xl relative z-10">
-            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-slate-200 shadow-sm mb-8">
-                <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
-                <span class="text-xs font-bold text-slate-600 uppercase tracking-wider">Area Bantul & Yogyakarta Selatan</span>
+        <!-- Trust Badges -->
+        <div class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-6 text-sm text-slate-400">
+            <div class="flex items-center justify-center space-x-2">
+                <i class="fas fa-check-circle text-emerald-400"></i>
+                <span>Bergaransi</span>
             </div>
-            
-            <h1 class="text-4xl lg:text-6xl font-extrabold text-slate-900 mb-6 leading-tight tracking-tight">
-                Ubah "Aku Benci Matematika" <br class="hidden md:block">
-                Jadi <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 to-indigo-600">"Oalah.. Ternyata Gini Caranya!"</span>
-            </h1>
-            
-            <p class="text-lg text-slate-600 mb-10 max-w-2xl mx-auto font-normal leading-relaxed">
-                Nggak ada anak yang bodoh, yang ada cuma belum nemu cara penjelasan yang "klik". 
-                Belajar santai bareng <strong>Mas Dani (Teknik Mesin)</strong>, kita bedah rumus rumit jadi logika sederhana.
-            </p>
-            
-            <div class="flex flex-col sm:flex-row justify-center gap-4">
-                <a href="https://wa.me/6288215518305?text=Halo%20Mas%20Dani,%20saya%20tertarik%20les%20privat,%20bisa%20konsultasi%20dulu?" 
-                   class="group relative inline-flex items-center justify-center px-8 py-4 font-bold text-white transition-all bg-gradient-to-r from-brand-600 to-indigo-600 rounded-xl hover:shadow-xl hover:shadow-brand-600/30 hover:-translate-y-1">
-                    Konsultasi Jadwal Gratis
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2 -mr-1 transition group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
-                    </svg>
-                </a>
+            <div class="flex items-center justify-center space-x-2">
+                <i class="fas fa-user-check text-emerald-400"></i>
+                <span>Teknisi Ahli</span>
             </div>
-            <p class="text-sm text-slate-400 mt-6 flex items-center justify-center gap-2 italic">
-                *Slot terbatas menyesuaikan jadwal kuliah kakak.
-            </p>
-        </div>
-    </section>
-
-    <section class="py-20 bg-slate-50 relative z-10 border-t border-slate-200">
-        <div class="container mx-auto px-4">
-            <div class="grid md:grid-cols-3 gap-8">
-                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-lg transition group">
-                    <div class="w-14 h-14 bg-brand-50 text-brand-600 flex items-center justify-center rounded-xl mb-6 text-3xl group-hover:scale-110 transition">🧠</div>
-                    <h3 class="font-bold text-xl text-slate-900 mb-3">Logika "Anak Teknik"</h3>
-                    <p class="text-slate-600 text-sm leading-relaxed">Saya tidak mengajarkan cara robot menjawab soal. Saya ajarkan cara berpikir runut dan analitis seperti engineer memecahkan masalah.</p>
-                </div>
-                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-lg transition group">
-                    <div class="w-14 h-14 bg-brand-50 text-brand-600 flex items-center justify-center rounded-xl mb-6 text-3xl group-hover:scale-110 transition">🤝</div>
-                    <h3 class="font-bold text-xl text-slate-900 mb-3">Mentor Seumuran</h3>
-                    <p class="text-slate-600 text-sm leading-relaxed">Jarak usia kita dekat. Belajar jadi luwes, nggak kaku kayak sama guru senior di sekolah. Bebas tanya hal sesepele apapun.</p>
-                </div>
-                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-lg transition group">
-                    <div class="w-14 h-14 bg-brand-50 text-brand-600 flex items-center justify-center rounded-xl mb-6 text-3xl group-hover:scale-110 transition">🎯</div>
-                    <h3 class="font-bold text-xl text-slate-900 mb-3">Fokus Target Kamu</h3>
-                    <p class="text-slate-600 text-sm leading-relaxed">Mau ngejar materi yang ketinggalan? Atau persiapan ujian blok? Kita susun strategi belajarnya sesuai kebutuhanmu saat ini.</p>
-                </div>
+            <div class="flex items-center justify-center space-x-2">
+                <i class="fas fa-clock text-emerald-400"></i>
+                <span>Respon Cepat</span>
+            </div>
+            <div class="flex items-center justify-center space-x-2">
+                <i class="fas fa-hand-holding-usd text-emerald-400"></i>
+                <span>Harga Terjangkau</span>
             </div>
         </div>
-    </section>
 
-    <section class="py-20 bg-white border-y border-slate-200">
-        <div class="container mx-auto px-4">
-            <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-10">
-                <div class="relative flex-shrink-0">
-                    <div class="w-36 h-36 rounded-full bg-slate-50 border-4 border-brand-100 overflow-hidden relative z-10 shadow-lg">
-    <img src="dani.png" alt="Foto Dani" class="w-full h-full object-cover">
-                        </div>
-                </div>
-                
-                <div class="text-center md:text-left">
-                    <h2 class="text-3xl font-bold text-slate-900 mb-2">Halo, saya Dani.</h2>
-                    <p class="text-brand-600 font-bold mb-4">Mahasiswa Teknik Mesin — Semester 4</p>
-                    <p class="text-slate-600 mb-6 leading-relaxed text-lg">
-                        "Saya percaya Matematika dan Fisika itu sebenarnya seru kalau kita tahu 'kenapa'-nya, bukan cuma 'bagaimana'-nya. Saya di sini untuk bantu kamu menemukan klik-nya."
-                    </p>
-                    <div class="inline-flex items-center gap-2 text-sm text-slate-500 bg-slate-50 px-4 py-2 rounded-full border border-slate-200">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-brand-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
-                        Domisili: Bantul, Yogyakarta
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    </main>
 
-    <section class="py-20 px-4 text-center bg-slate-50">
-        <h2 class="text-3xl font-bold text-slate-900 mb-8">Siap Ubah Nilai Matematikamu?</h2>
-        <a href="https://wa.me/6288215518305?text=Halo%20Mas%20Dani,%20saya%20mau%20tanya%20detail%20les%20privatnya" 
-           class="inline-block bg-brand-600 hover:bg-brand-700 text-white font-bold text-lg px-10 py-4 rounded-xl shadow-xl shadow-brand-600/20 transition transform hover:-translate-y-1">
-            Chat WhatsApp Mas Dani &rarr;
-        </a>
-    </section>
-
-    <footer class="bg-slate-900 py-10 border-t border-slate-800 text-center">
-        <div class="container mx-auto px-4">
-            <p class="mb-2 text-lg font-bold text-white">MathDani Private.</p>
-            <p class="mb-6 text-sm text-slate-400">Bantul - Yogyakarta | WA: 0882-1551-8305</p>
-            
-            <div class="text-xs flex justify-center gap-6 text-slate-500 mb-8">
-                <a href="#" class="hover:text-white transition">Privacy Policy</a>
-                <a href="#" class="hover:text-white transition">Terms & Conditions</a>
-            </div>
-            
-            <p class="text-[10px] text-slate-600 max-w-xl mx-auto leading-relaxed">
-                Disclaimer: Landing page ini dibuat sebagai bagian dari project eksperimen digital marketing (Google Ads Learning). Layanan les privat yang ditawarkan bersifat rintisan.
-            </p>
-        </div>
+    <!-- Simple Footer -->
+    <footer class="absolute bottom-6 w-full text-center z-10 text-slate-500 text-xs">
+        <p>Melayani seluruh area Yogyakarta, Bantul, Sleman & Kulonprogo</p>
     </footer>
 
 </body>
